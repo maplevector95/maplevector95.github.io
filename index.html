@@ -1,0 +1,1649 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大渔影视网_高清原创视频内容平台_大渔影视网品牌官网</title>
+<meta name="description" content="大渔影视网官方网站，专注原创高清视频内容生态，汇聚专业创作者，提供精品剧集、纪实影像与行业观察，值得信赖的视频品牌平台。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230e7c86'/%3E%3Cstop offset='1' stop-color='%231b3a4b'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Cpath d='M20 22h24v6H35v16h-7V28h-8z' fill='%23f2c14e'/%3E%3Ccircle cx='46' cy='44' r='6' fill='%23f2c14e' opacity='.75'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f2430;
+  --ink-2:#274452;
+  --teal:#0e7c86;
+  --teal-deep:#0a5c63;
+  --teal-soft:#e3f2f3;
+  --gold:#f2c14e;
+  --bg:#f6f8f8;
+  --card:#ffffff;
+  --line:#dbe6e7;
+  --muted:#607a84;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(15,36,48,.09);
+  --head-h:118px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head-h)}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{margin:0;line-height:1.35;font-weight:800;letter-spacing:.01em}
+p{margin:0}
+ul{margin:0;padding:0;list-style:none}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.sticky-head{position:sticky;top:0;z-index:80}
+
+/* 公告条 */
+.notice{
+  background:linear-gradient(90deg,var(--teal-deep),var(--teal) 55%,#128f8a);
+  color:#eafaf8;font-size:13.5px;
+}
+.notice .wrap{display:flex;align-items:center;gap:14px;min-height:40px;padding:6px 0;flex-wrap:wrap}
+.notice .tag{
+  background:var(--gold);color:#3b2a05;font-weight:800;font-size:12px;
+  padding:2px 9px;border-radius:999px;letter-spacing:.06em;white-space:nowrap;
+}
+.notice ul{display:flex;gap:22px;flex-wrap:wrap;flex:1;min-width:0}
+.notice li{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.notice li b{color:var(--gold);font-weight:700}
+.notice .notice-more{font-weight:700;color:#fff;border-bottom:1px dashed rgba(255,255,255,.6);white-space:nowrap}
+
+/* 页头 */
+.site-head{background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.head-bar{display:flex;align-items:center;gap:22px;min-height:78px}
+.logo{display:flex;align-items:center;gap:10px;flex-shrink:0}
+.logo-mark{
+  width:40px;height:40px;border-radius:12px;flex-shrink:0;
+  background:linear-gradient(135deg,var(--teal),var(--ink));
+  display:grid;place-items:center;color:var(--gold);font-weight:900;font-size:19px;
+  box-shadow:0 6px 14px rgba(14,124,134,.28);
+}
+.logo-txt strong{display:block;font-size:19px;letter-spacing:.02em}
+.logo-txt span{display:block;font-size:11px;color:var(--muted);letter-spacing:.22em}
+.nav{margin-left:auto;display:flex;align-items:center;gap:4px}
+.nav a{
+  padding:8px 12px;border-radius:9px;font-size:14.5px;color:var(--ink-2);font-weight:600;
+  transition:.2s;
+}
+.nav a:hover{background:var(--teal-soft);color:var(--teal-deep)}
+.head-tools{display:flex;align-items:center;gap:10px;margin-left:8px}
+.search{
+  display:flex;align-items:center;gap:6px;background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:4px 6px 4px 14px;transition:.2s;
+}
+.search:focus-within{border-color:var(--teal);box-shadow:0 0 0 3px rgba(14,124,134,.13);background:#fff}
+.search input{border:0;background:none;outline:none;width:132px;font-size:14px;color:var(--ink)}
+.search button{
+  background:var(--teal);color:#fff;border-radius:999px;font-size:13px;font-weight:700;
+  padding:5px 13px;transition:.2s;
+}
+.search button:hover{background:var(--teal-deep)}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  padding:9px 18px;border-radius:999px;font-weight:700;font-size:14px;transition:.22s;
+  border:1px solid transparent;white-space:nowrap;
+}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:0 8px 18px rgba(14,124,134,.26)}
+.btn-primary:hover{background:var(--teal-deep);transform:translateY(-1px)}
+.btn-ghost{border-color:var(--line);color:var(--ink-2);background:#fff}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal-deep);background:var(--teal-soft)}
+.btn-gold{background:var(--gold);color:#3b2a05}
+.btn-gold:hover{filter:brightness(1.05)}
+.menu-toggle{display:none;width:42px;height:42px;border-radius:11px;border:1px solid var(--line);align-items:center;justify-content:center;background:#fff}
+.menu-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink)}
+.menu-toggle span::before{top:-6px}.menu-toggle span::after{top:6px}
+.search-hint{
+  display:none;padding:0 0 10px;font-size:13px;color:var(--teal-deep);
+}
+.search-hint.on{display:block}
+
+/* 首屏 */
+.hero{padding:44px 0 30px;background:
+  radial-gradient(900px 380px at 88% -10%,rgba(14,124,134,.14),transparent 70%),
+  radial-gradient(700px 320px at 4% 110%,rgba(242,193,78,.16),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:5fr 5fr;gap:44px;align-items:center}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:800;letter-spacing:.12em;
+  color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:5px 14px;margin-bottom:16px;
+}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--teal);display:inline-block}
+h1{font-size:clamp(30px,4.4vw,50px);letter-spacing:.01em}
+h1 em{font-style:normal;color:var(--teal);position:relative}
+h1 em::after{content:"";position:absolute;left:0;right:0;bottom:6px;height:9px;background:rgba(242,193,78,.5);z-index:-1;border-radius:3px}
+.hero-lead{margin-top:18px;font-size:16.5px;color:var(--ink-2);max-width:34em}
+.hero-desc{margin-top:12px;font-size:14.5px;color:var(--muted);max-width:36em}
+.hero-actions{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:30px;max-width:520px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;box-shadow:0 4px 14px rgba(15,36,48,.05)}
+.stat b{display:block;font-size:26px;color:var(--teal-deep);line-height:1.2;letter-spacing:.01em}
+.stat span{font-size:12.5px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-frame{
+  position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);
+  aspect-ratio:16/12;background:#0f2430;
+}
+.hero-frame img{width:100%;height:100%;object-fit:cover}
+.hero-badge{
+  position:absolute;left:16px;bottom:16px;right:16px;
+  background:rgba(9,28,36,.72);backdrop-filter:blur(6px);color:#eafaf8;
+  border-radius:12px;padding:12px 15px;display:flex;align-items:center;gap:12px;
+}
+.hero-badge .dot{width:9px;height:9px;border-radius:50%;background:#ff5a4d;box-shadow:0 0 0 4px rgba(255,90,77,.25);flex-shrink:0}
+.hero-badge p{font-size:13.5px;line-height:1.5}
+.hero-badge small{display:block;color:#9fc3c7;font-size:11.5px;letter-spacing:.08em}
+.hero-float{
+  position:absolute;top:-16px;right:-10px;background:var(--gold);color:#3b2a05;
+  border-radius:14px;padding:10px 15px;font-weight:800;font-size:13px;box-shadow:0 10px 20px rgba(0,0,0,.12);
+  transform:rotate(2deg);
+}
+.hero-float span{display:block;font-size:11px;font-weight:600;opacity:.75}
+
+/* 通用区块 */
+section{padding:52px 0}
+.sec-head{display:flex;align-items:flex-end;gap:18px;flex-wrap:wrap;margin-bottom:28px}
+.sec-head .kicker{font-size:12.5px;font-weight:800;letter-spacing:.2em;color:var(--teal);text-transform:uppercase;margin-bottom:6px}
+.sec-head h2{font-size:clamp(23px,2.9vw,32px)}
+.sec-head p{color:var(--muted);font-size:14.5px;max-width:36em;margin-top:8px}
+.sec-head .more{margin-left:auto;font-size:14px;font-weight:700;color:var(--teal-deep);border-bottom:2px solid var(--teal-soft);padding-bottom:2px}
+.sec-head .more:hover{border-color:var(--teal)}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.split{display:grid;grid-template-columns:1.02fr .98fr;gap:34px;align-items:start}
+
+/* 焦点内容 */
+.focus{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch;
+}
+.focus-main{
+  background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:var(--shadow);
+  display:flex;flex-direction:column;transition:.25s;
+}
+.focus-main:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(15,36,48,.13)}
+.focus-main .thumb{position:relative;aspect-ratio:16/9;background:#0f2430;overflow:hidden}
+.focus-main .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.focus-main:hover .thumb img{transform:scale(1.035)}
+.play-badge{
+  position:absolute;left:14px;top:14px;background:rgba(9,28,36,.75);color:#fff;font-size:12px;font-weight:700;
+  border-radius:999px;padding:4px 11px;display:flex;align-items:center;gap:6px;
+}
+.play-badge::before{content:"";width:0;height:0;border-left:8px solid var(--gold);border-top:5px solid transparent;border-bottom:5px solid transparent}
+.focus-main .body{padding:20px 22px 22px;display:flex;flex-direction:column;flex:1}
+.tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{font-size:12px;font-weight:700;color:var(--teal-deep);background:var(--teal-soft);border-radius:999px;padding:2px 10px}
+.tag.gold{background:#fdf3d9;color:#8a6410}
+.focus-main h3{font-size:21px}
+.focus-main .body p{font-size:14px;color:var(--muted);margin-top:10px}
+.meta{display:flex;align-items:center;gap:14px;font-size:12.5px;color:var(--muted);flex-wrap:wrap;margin-top:14px}
+.meta .who{display:flex;align-items:center;gap:7px;font-weight:700;color:var(--ink-2)}
+.av{width:26px;height:26px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;flex-shrink:0}
+.push-right{margin-left:auto}
+.ops{display:flex;gap:8px;margin-top:16px;padding-top:14px;border-top:1px dashed var(--line);flex-wrap:wrap}
+.op{
+  font-size:13px;font-weight:700;color:var(--ink-2);background:var(--bg);border:1px solid var(--line);
+  border-radius:999px;padding:6px 14px;display:inline-flex;align-items:center;gap:6px;transition:.2s;
+}
+.op:hover{border-color:var(--teal);color:var(--teal-deep);background:var(--teal-soft)}
+.op.active{background:var(--teal);color:#fff;border-color:var(--teal)}
+.op.fav.active{background:#ff5a4d;border-color:#ff5a4d}
+
+/* 视频条目列表 */
+.vlist{display:flex;flex-direction:column;gap:14px}
+.vitem{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;
+  display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;transition:.22s;
+}
+.vitem:hover{border-color:#bcd8da;box-shadow:0 10px 22px rgba(15,36,48,.08);transform:translateY(-2px)}
+.vitem h3{font-size:16.5px;display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.vitem h3 .idx{
+  font-size:12px;font-weight:800;color:var(--teal);background:var(--teal-soft);
+  border-radius:6px;padding:1px 7px;flex-shrink:0;
+}
+.vitem p{font-size:13.5px;color:var(--muted);margin-top:6px}
+.vitem .ops{grid-column:1/-1;border-top:0;padding-top:0;margin-top:8px}
+.vitem .views{font-size:12.5px;color:var(--muted);text-align:right;white-space:nowrap;font-weight:700}
+
+/* 图文索引 */
+.index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.icard{
+  background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  display:flex;flex-direction:column;transition:.24s;
+}
+.icard:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8da}
+.icard .pic{aspect-ratio:16/10;overflow:hidden;background:#0f2430}
+.icard .pic img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.icard:hover .pic img{transform:scale(1.04)}
+.icard .txt{padding:16px 18px 18px;display:flex;flex-direction:column;flex:1}
+.icard h3{font-size:17px}
+.icard .txt p{font-size:13.5px;color:var(--muted);margin-top:8px;flex:1}
+.icard .meta{margin-top:14px}
+
+/* 专题 */
+.topic-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.topic{
+  background:linear-gradient(160deg,#fff,#f2f9f9);
+  border:1px solid var(--line);border-radius:18px;padding:24px;position:relative;overflow:hidden;
+}
+.topic::before{content:"";position:absolute;right:-40px;top:-40px;width:130px;height:130px;border-radius:50%;background:rgba(14,124,134,.07)}
+.topic .status{
+  display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:800;
+  color:#8a6410;background:#fdf3d9;border-radius:999px;padding:3px 11px;margin-bottom:12px;
+}
+.topic .status i{width:7px;height:7px;border-radius:50%;background:#e0a800}
+.topic h3{font-size:19px;position:relative}
+.topic > p{font-size:13.8px;color:var(--muted);margin-top:9px}
+.topic ul{margin-top:16px;display:flex;flex-direction:column;gap:9px;position:relative}
+.topic li{
+  font-size:14px;color:var(--ink-2);padding-left:20px;position:relative;
+}
+.topic li::before{content:"";position:absolute;left:2px;top:9px;width:7px;height:7px;border-radius:2px;background:var(--teal);opacity:.55}
+.topic .meta{margin-top:16px}
+
+/* 作者 */
+.author-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.author{
+  background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;transition:.24s;text-align:left;
+  display:flex;flex-direction:column;
+}
+.author:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd8da}
+.author-top{display:flex;align-items:center;gap:13px}
+.author-top .av{width:52px;height:52px;font-size:20px;border-radius:16px}
+.author-top h3{font-size:17px}
+.author-top .field{font-size:12.5px;color:var(--teal-deep);font-weight:700}
+.author p{font-size:13.5px;color:var(--muted);margin-top:14px;flex:1}
+.author .nums{display:flex;gap:18px;margin-top:14px;padding-top:13px;border-top:1px dashed var(--line);font-size:12.5px;color:var(--muted)}
+.author .nums b{color:var(--ink);font-size:15px;margin-right:3px}
+.author .ops{margin-top:12px}
+.author .ops .op{font-size:12.5px;padding:5px 12px}
+
+/* 榜单 */
+.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rank{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+.rank h3{font-size:17px;display:flex;align-items:center;gap:8px;padding-bottom:12px;border-bottom:2px solid var(--teal-soft)}
+.rank h3 .badge{font-size:11px;font-weight:800;color:#fff;background:var(--teal);border-radius:6px;padding:2px 8px}
+.rank ol{margin-top:6px;counter-reset:r}
+.rank li{
+  display:flex;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px dashed var(--line);
+  font-size:14px;color:var(--ink-2);
+}
+.rank li:last-child{border-bottom:0}
+.rank li::before{
+  counter-increment:r;content:counter(r);font-weight:900;font-size:13px;
+  color:var(--muted);width:18px;flex-shrink:0;
+}
+.rank li:nth-child(1)::before{color:#d99b00}
+.rank li:nth-child(2)::before{color:#7f97a0}
+.rank li:nth-child(3)::before{color:#b07d4a}
+.rank li span{margin-left:auto;font-size:12px;color:var(--muted);white-space:nowrap;font-weight:700}
+
+/* 评价 */
+.quotes{columns:2;column-gap:22px}
+.quote{
+  break-inside:avoid;background:#fff;border:1px solid var(--line);border-radius:15px;
+  padding:20px 22px;margin-bottom:22px;position:relative;transition:.22s;
+}
+.quote:hover{border-color:#bcd8da;box-shadow:0 10px 22px rgba(15,36,48,.07)}
+.quote::before{
+  content:"“";position:absolute;right:18px;top:6px;font-size:44px;line-height:1;color:rgba(14,124,134,.16);font-family:Georgia,serif;
+}
+.quote p{font-size:14.5px;color:var(--ink-2);position:relative}
+.quote .who{display:flex;align-items:center;gap:9px;margin-top:15px;font-size:13px;color:var(--muted)}
+.quote .who b{color:var(--ink);font-size:13.5px}
+.quote .stars{color:#e0a800;font-size:12px;letter-spacing:2px;margin-top:8px}
+
+/* 企业简介 / 解析 */
+.intro-card{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:28px 30px;box-shadow:0 6px 18px rgba(15,36,48,.05);
+}
+.intro-card h2{font-size:25px;margin-bottom:14px}
+.intro-card p{font-size:15px;color:var(--ink-2);margin-top:12px}
+.intro-card .hl{color:var(--teal-deep);font-weight:800}
+.mini-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.mini-stats div{background:var(--teal-soft);border-radius:12px;padding:14px 16px}
+.mini-stats b{display:block;font-size:22px;color:var(--teal-deep)}
+.mini-stats span{font-size:12.5px;color:var(--muted)}
+
+.analysis{display:flex;flex-direction:column;gap:26px}
+.analysis .block{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px 26px}
+.analysis h3{font-size:18.5px;margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.analysis h3 .no{
+  width:26px;height:26px;border-radius:8px;background:var(--teal);color:#fff;font-size:13px;
+  display:grid;place-items:center;flex-shrink:0;font-weight:800;
+}
+.analysis p{font-size:14.5px;color:var(--ink-2);margin-top:8px}
+.analysis p + p{margin-top:10px}
+.analysis .kv{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+.analysis .kv span{font-size:12.5px;font-weight:700;color:var(--teal-deep);background:var(--teal-soft);border-radius:8px;padding:4px 11px}
+
+/* 动态 */
+.news{display:flex;flex-direction:column;gap:0;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.news li{
+  display:grid;grid-template-columns:86px minmax(0,1fr) auto;gap:16px;align-items:center;
+  padding:16px 22px;border-bottom:1px solid var(--line);transition:.2s;
+}
+.news li:last-child{border-bottom:0}
+.news li:hover{background:#f4fafa}
+.news time{font-size:13px;font-weight:800;color:var(--teal-deep);letter-spacing:.02em}
+.news h3{font-size:15.5px;font-weight:700}
+.news p{font-size:13px;color:var(--muted);margin-top:3px}
+.news .pill{font-size:11.5px;font-weight:800;color:#8a6410;background:#fdf3d9;border-radius:999px;padding:3px 10px;white-space:nowrap}
+
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:12px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:0 20px;transition:.2s;
+}
+.faq details[open]{border-color:#bcd8da;box-shadow:0 8px 20px rgba(15,36,48,.06)}
+.faq summary{
+  list-style:none;cursor:pointer;padding:16px 0;font-weight:700;font-size:15.5px;
+  display:flex;align-items:center;gap:12px;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;font-size:20px;color:var(--teal);font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"–"}
+.faq .ans{padding:0 0 18px;font-size:14px;color:var(--muted);border-top:1px dashed var(--line);padding-top:14px}
+
+/* 合作墙 */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.partner{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px 16px;
+  text-align:center;transition:.22s;
+}
+.partner:hover{border-color:var(--teal);background:var(--teal-soft);transform:translateY(-3px)}
+.partner .mark{
+  width:44px;height:44px;margin:0 auto 10px;border-radius:12px;display:grid;place-items:center;
+  font-weight:900;font-size:17px;color:#fff;
+}
+.partner b{display:block;font-size:14px}
+.partner span{display:block;font-size:12px;color:var(--muted);margin-top:2px}
+
+/* 投稿 CTA */
+.cta{
+  background:linear-gradient(135deg,var(--ink),#124351 70%,var(--teal-deep));
+  border-radius:22px;padding:38px 36px;color:#eafaf8;display:grid;grid-template-columns:minmax(0,1fr) auto;
+  gap:24px;align-items:center;box-shadow:0 18px 40px rgba(9,40,50,.24);
+}
+.cta h2{font-size:26px;color:#fff}
+.cta p{font-size:14.5px;color:#b7d5d8;margin-top:10px;max-width:44em}
+.cta .hero-actions{margin-top:0}
+
+/* 页脚 */
+footer{background:var(--ink);color:#b9cdd3;padding:50px 0 0;font-size:14px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:34px;padding-bottom:36px}
+.foot-grid .logo-txt strong{color:#fff}
+.foot-grid p{font-size:13.5px;color:#91abb3;margin-top:14px;line-height:1.8}
+.foot-col h4{color:#fff;font-size:14.5px;margin-bottom:14px;letter-spacing:.04em}
+.foot-col a{display:block;font-size:13.5px;color:#9fb9c0;padding:4px 0;transition:.2s}
+.foot-col a:hover{color:var(--gold)}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.1);padding:18px 0 22px;font-size:12.5px;color:#7d99a1;
+  display:flex;gap:18px;flex-wrap:wrap;align-items:center;
+}
+.foot-bottom span{white-space:nowrap}
+
+/* 回到顶部与toast */
+.to-top{
+  position:fixed;right:22px;bottom:26px;width:46px;height:46px;border-radius:50%;
+  background:var(--teal);color:#fff;display:grid;place-items:center;font-size:19px;
+  box-shadow:0 10px 24px rgba(14,124,134,.36);opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:.25s;z-index:70;
+}
+.to-top.on{opacity:1;visibility:visible;transform:none}
+.to-top:hover{background:var(--teal-deep)}
+.toast{
+  position:fixed;left:50%;bottom:36px;transform:translate(-50%,20px);z-index:120;
+  background:rgba(15,36,48,.94);color:#fff;font-size:14px;padding:11px 22px;border-radius:999px;
+  opacity:0;visibility:hidden;transition:.28s;box-shadow:0 12px 30px rgba(0,0,0,.24);
+  max-width:88vw;text-align:center;
+}
+.toast.on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* 弹窗 */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,28,36,.56);backdrop-filter:blur(3px);
+  z-index:110;display:grid;place-items:center;padding:20px;opacity:0;visibility:hidden;transition:.24s;
+}
+.modal-mask.on{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:20px;width:min(520px,100%);padding:28px 30px;box-shadow:0 24px 60px rgba(0,0,0,.3);
+  transform:translateY(14px);transition:.26s;max-height:86vh;overflow:auto;
+}
+.modal-mask.on .modal{transform:none}
+.modal h3{font-size:20px;margin-bottom:6px}
+.modal .sub{font-size:13.5px;color:var(--muted)}
+.modal form{display:flex;flex-direction:column;gap:12px;margin-top:18px}
+.modal label{font-size:13.5px;font-weight:700;color:var(--ink-2)}
+.modal input,.modal textarea,.modal select{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 13px;font-size:14px;
+  font-family:inherit;outline:none;background:var(--bg);transition:.2s;color:var(--ink);
+}
+.modal input:focus,.modal textarea:focus,.modal select:focus{border-color:var(--teal);background:#fff;box-shadow:0 0 0 3px rgba(14,124,134,.12)}
+.modal textarea{resize:vertical;min-height:88px}
+.modal .modal-actions{display:flex;gap:10px;margin-top:6px}
+.modal .close{
+  position:absolute;top:16px;right:18px;width:34px;height:34px;border-radius:50%;
+  background:var(--bg);display:grid;place-items:center;font-size:18px;color:var(--muted);
+}
+.modal-wrap{position:relative}
+.modal .share-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:18px}
+.modal .share-row button{border:1px solid var(--line);border-radius:12px;padding:12px 8px;font-size:13.5px;font-weight:700;transition:.2s}
+.modal .share-row button:hover{border-color:var(--teal);background:var(--teal-soft);color:var(--teal-deep)}
+.comment-list{display:flex;flex-direction:column;gap:12px;margin-top:16px}
+.comment-list li{background:var(--bg);border-radius:11px;padding:11px 14px;font-size:13.5px;color:var(--ink-2)}
+.comment-list li b{color:var(--teal-deep)}
+
+@media (max-width:980px){
+  .hero-grid,.focus,.split{grid-template-columns:1fr}
+  .index-grid,.author-grid,.rank-grid,.topic-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .quotes{columns:1}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;
+    padding:10px 4vw 16px;gap:2px;box-shadow:0 16px 30px rgba(15,36,48,.1);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 14px}
+  .menu-toggle{display:flex}
+  .head-bar{position:relative;gap:12px}
+  .head-tools{margin-left:auto}
+  .search input{width:96px}
+  .cta{grid-template-columns:1fr}
+  html{--head-h:112px}
+}
+@media (max-width:640px){
+  .index-grid,.author-grid,.rank-grid,.topic-grid,.partners,.mini-stats,.hero-stats{grid-template-columns:1fr}
+  .news li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .news time{font-size:12px}
+  .news .pill{justify-self:start}
+  .head-tools .btn-gold{display:none}
+  .cta{padding:26px 22px}
+  .foot-grid{grid-template-columns:1fr}
+  .hero-float{position:static;display:inline-block;margin-bottom:10px;transform:none}
+  .vitem{grid-template-columns:minmax(0,1fr)}
+  .vitem .views{text-align:left}
+  .intro-card,.analysis .block{padding:20px}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="sticky-head">
+  <div class="notice" id="notice">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <ul>
+        <li><b>12-01</b> 冬季纪实企划《渔火不熄》第 2 集已上线，4K 高清正版首播</li>
+        <li><b>11-29</b> 创作者扶持计划第 9 期开放报名，新增 30 个签约名额</li>
+        <li><b>11-27</b> 大渔影视网客户端 v4.2 发布，支持离线下载与倍速观看</li>
+      </ul>
+      <a class="notice-more" href="#news">全部动态</a>
+    </div>
+  </div>
+  <header class="site-head">
+    <div class="wrap head-bar">
+      <a class="logo" href="#top" aria-label="大渔影视网首页">
+        <span class="logo-mark">渔</span>
+        <span class="logo-txt"><strong>大渔影视网</strong><span>DAYU FILM</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#content">精品内容</a>
+        <a href="#topics">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#rank">榜单</a>
+        <a href="#brand">品牌故事</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search">
+          <input id="searchInput" type="search" placeholder="搜索剧集 / 创作者" aria-label="站内搜索">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="btn btn-gold" id="uploadBtn" type="button">投稿上传</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="展开导航" aria-expanded="false"><span></span></button>
+      </div>
+    </div>
+    <div class="wrap search-hint" id="searchHint" role="status"></div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- 首屏 -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>官方网站 · 原创高清视频品牌</span>
+        <h1>大渔影视网<em>用影像</em>打捞真实生活</h1>
+        <p class="hero-lead">作为深耕纪实与剧情短片领域的视频品牌，大渔影视网官方网站为创作者与企业搭建高品质内容生态，让每一段真实的故事都被高清呈现。</p>
+        <p class="hero-desc">我们坚持原创与正版，用专业制作与社区陪伴，把日常里的微光做成值得反复观看的精品内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#content">观看精品内容</a>
+          <a class="btn btn-ghost" href="#creators">认识创作者</a>
+          <button class="btn btn-ghost" id="shareBtnTop" type="button">分享官网</button>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b data-count="12800">12800</b><span>原创视频作品</span></div>
+          <div class="stat"><b data-count="316">316</b><span>签约创作者</span></div>
+          <div class="stat"><b data-count="960">960</b><span>万累计播放</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <span class="hero-float">本周首播<span>4K 修复版 · 正版高清</span></span>
+        <div class="hero-frame">
+          <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 600'%3E%3Cdefs%3E%3ClinearGradient id='sky' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23123344'/%3E%3Cstop offset='.55' stop-color='%230e7c86'/%3E%3Cstop offset='1' stop-color='%23f2c14e'/%3E%3C/linearGradient%3E%3ClinearGradient id='sea' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f2c14e'/%3E%3Cstop offset='1' stop-color='%230a3d4a'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='600' fill='url(%23sky)'/%3E%3Ccircle cx='560' cy='250' r='70' fill='%23ffe9a8' opacity='.85'/%3E%3Cpath d='M0 340 Q200 310 400 338 T800 330 V600 H0Z' fill='url(%23sea)'/%3E%3Cpath d='M0 400 Q220 372 430 398 T800 388 V600 H0Z' fill='%230c5560' opacity='.85'/%3E%3Cg stroke='%23eafaf8' stroke-width='3' opacity='.4'%3E%3Cpath d='M80 470 q40 -14 80 0'/%3E%3Cpath d='M520 500 q50 -16 100 0'/%3E%3Cpath d='M300 520 q36 -12 72 0'/%3E%3C/g%3E%3Cg%3E%3Cpath d='M180 470 l60 -14 52 14 -30 90 -70 4z' fill='%230b1f2a'/%3E%3Cpath d='M180 470 l40 -80 40 66z' fill='%23102634'/%3E%3Cpath d='M300 500 l26 -40 26 40z' fill='%23102634'/%3E%3C/g%3E%3Cg fill='%23ffe9a8' opacity='.8'%3E%3Ccircle cx='250' cy='300' r='4'/%3E%3Ccircle cx='330' cy='240' r='3'/%3E%3Ccircle cx='420' cy='300' r='3.5'/%3E%3Ccircle cx='680' cy='210' r='3'/%3E%3C/g%3E%3C/svg%3E" alt="大渔影视网品牌首屏主视觉：暮色海面上返航的渔船与金色余晖" width="800" height="600">
+          <div class="hero-badge">
+            <span class="dot"></span>
+            <p>正在首播 · 纪实企划《渔火不熄》<small>第 2 集 · 4K 高清 · 85 分钟</small></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 焦点内容 -->
+  <section class="alt" id="content">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Editor's Pick</div>
+          <h2>大渔影视网精品内容焦点</h2>
+          <p>每周由内容编辑与社区共同推选，聚焦真实的纪实影像与原创剧集。</p>
+        </div>
+        <a class="more" href="#videos">查看全部视频</a>
+      </div>
+
+      <div class="focus">
+        <article class="focus-main">
+          <div class="thumb">
+            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 450'%3E%3Cdefs%3E%3ClinearGradient id='dusk' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230b2b38'/%3E%3Cstop offset='.5' stop-color='%23136d78'/%3E%3Cstop offset='1' stop-color='%23244a3c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='800' height='450' fill='url(%23dusk)'/%3E%3Cg opacity='.25' fill='none' stroke='%23f2c14e' stroke-width='2'%3E%3Cpath d='M40 340 q90 -70 180 0 t180 0 t180 0 t180 0'/%3E%3Cpath d='M40 370 q90 -70 180 0 t180 0 t180 0 t180 0'/%3E%3C/g%3E%3Cg%3E%3Crect x='300' y='170' width='200' height='120' rx='8' fill='%23091924' opacity='.9'/%3E%3Crect x='318' y='188' width='164' height='84' rx='4' fill='%23f2c14e' opacity='.85'/%3E%3Ccircle cx='400' cy='230' r='22' fill='%23091924'/%3E%3Cpath d='M394 220 l18 10 -18 10z' fill='%23f2c14e'/%3E%3C/g%3E%3Cg fill='%23eafaf8' opacity='.7'%3E%3Crect x='60' y='300' width='4' height='60'/%3E%3Crect x='90' y='320' width='4' height='40'/%3E%3Crect x='720' y='310' width='4' height='50'/%3E%3C/g%3E%3C/svg%3E" alt="纪实企划《渔火不熄》主视觉：夜色码头与亮起的放映屏" width="800" height="450">
+            <span class="play-badge">重点推荐</span>
+          </div>
+          <div class="body">
+            <div class="tagrow"><span class="tag">纪实影像</span><span class="tag gold">官方首发</span><span class="tag">4K</span></div>
+            <h3>《渔火不熄》：一座海边小城的十二个深夜</h3>
+            <p>摄制组跟随三位夜班工作者，记录码头、渔船与凌晨四点的菜市场。没有旁白，只有真实的声音与体温，呈现普通人的坚守与温暖。</p>
+            <div class="meta">
+              <span class="who"><span class="av" style="background:#0e7c86">舟</span>渔舟纪实</span>
+              <span>85 分钟</span>
+              <span>12.6 万播放</span>
+            </div>
+            <div class="ops">
+              <button class="op like" data-likes="1268" type="button">赞 <b>1268</b></button>
+              <button class="op fav" type="button">收藏</button>
+              <button class="op" data-share="渔火不熄" type="button">分享</button>
+              <button class="op" data-comment="渔火不熄" type="button">评论</button>
+            </div>
+          </div>
+        </article>
+
+        <div class="vlist">
+          <article class="vitem">
+            <div>
+              <h3><span class="idx">01</span>《凌晨四点的渔市》第一集：冰块与体温</h3>
+              <p>跟随卸货工老陈走过一条完整的渔市流水线，用声音重建一座城市的清晨。</p>
+              <div class="tagrow" style="margin-top:8px"><span class="tag">纪实</span><span class="tag">城市探索</span></div>
+            </div>
+            <span class="views">8.4 万播放</span>
+            <div class="ops">
+              <button class="op like" data-likes="642" type="button">赞 <b>642</b></button>
+              <button class="op fav" type="button">收藏</button>
+              <button class="op" data-comment="凌晨四点的渔市" type="button">评论</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div>
+              <h3><span class="idx">02</span>《修补一张旧渔网需要多少小时》</h3>
+              <p>手艺人阿琴的补网教程，从选线到打结，完整记录一项正在消失的实用技巧。</p>
+              <div class="tagrow" style="margin-top:8px"><span class="tag">手作DIY</span><span class="tag gold">教程干货</span></div>
+            </div>
+            <span class="views">6.1 万播放</span>
+            <div class="ops">
+              <button class="op like" data-likes="518" type="button">赞 <b>518</b></button>
+              <button class="op fav" type="button">收藏</button>
+              <button class="op" data-comment="修补一张旧渔网" type="button">评论</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div>
+              <h3><span class="idx">03</span>《海风里的厨房》：一锅鱼汤的三种做法</h3>
+              <p>把当季小杂鱼做成家常鲜味，主厨阿森分享火候与去腥的关键细节。</p>
+              <div class="tagrow" style="margin-top:8px"><span class="tag">美食烹饪</span><span class="tag">生活方式</span></div>
+            </div>
+            <span class="views">9.7 万播放</span>
+            <div class="ops">
+              <button class="op like" data-likes="874" type="button">赞 <b>874</b></button>
+              <button class="op fav" type="button">收藏</button>
+              <button class="op" data-comment="海风里的厨房" type="button">评论</button>
+            </div>
+          </article>
+          <article class="vitem">
+            <div>
+              <h3><span class="idx">04</span>《一台老放映机的修复日记》</h3>
+              <p>修复师用 40 天让一台 1978 年的放映机重新转动，讲述光影背后的耐心。</p>
+              <div class="tagrow" style="margin-top:8px"><span class="tag">创作幕后</span><span class="tag">治愈影像</span></div>
+            </div>
+            <span class="views">5.2 万播放</span>
+            <div class="ops">
+              <button class="op like" data-likes="431" type="button">赞 <b>431</b></button>
+              <button class="op fav" type="button">收藏</button>
+              <button class="op" data-comment="老放映机的修复日记" type="button">评论</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 视频列表 -->
+  <section id="videos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Video Index</div>
+          <h2>热门视频 · 文字索引</h2>
+          <p>大渔影视网以文字索引的方式整理本周热门原创内容，方便快速检索与收藏。</p>
+        </div>
+        <a class="more" href="#rank">看热度榜</a>
+      </div>
+
+      <div class="vlist">
+        <article class="vitem">
+          <div>
+            <h3><span class="idx">01</span>《海岸线 120 公里》骑行记录：把风装进镜头</h3>
+            <p>三人骑行小队沿海岸线完成 120 公里拍摄，分享设备防抖与天气判断的实用技巧。</p>
+            <div class="tagrow" style="margin-top:8px"><span class="tag">户外活动</span><span class="tag">旅行见闻</span><span class="tag">实用技巧</span></div>
+          </div>
+          <span class="views">14.2 万播放</span>
+          <div class="ops">
+            <button class="op like" data-likes="1533" type="button">赞 <b>1533</b></button>
+            <button class="op fav" type="button">收藏</button>
+            <button class="op" data-share="海岸线120公里" type="button">分享</button>
+            <button class="op" data-comment="海岸线120公里" type="button">评论</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <div>
+            <h3><span class="idx">02</span>《旧船木的新生活》：把拆船木做成家具</h3>
+            <p>木作工作室记录从选料到打磨的全程，讲述旧材料如何在匠人手中重新获得生命。</p>
+            <div class="tagrow" style="margin-top:8px"><span class="tag">手作DIY</span><span class="tag">家居收纳</span></div>
+          </div>
+          <span class="views">7.8 万播放</span>
+          <div class="ops">
+            <button class="op like" data-likes="702" type="button">赞 <b>702</b></button>
+            <button class="op fav" type="button">收藏</button>
+            <button class="op" data-share="旧船木的新生活" type="button">分享</button>
+            <button class="op" data-comment="旧船木的新生活" type="button">评论</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <div>
+            <h3><span class="idx">03</span>《给女儿的一封信》短片：父亲镜头里的十年</h3>
+            <p>用家庭录像带重新剪辑的成长影像，情感真挚，适合与家人一起观看的治愈短片。</p>
+            <div class="tagrow" style="margin-top:8px"><span class="tag">情感故事</span><span class="tag">亲子成长</span></div>
+          </div>
+          <span class="views">11.5 万播放</span>
+          <div class="ops">
+            <button class="op like" data-likes="1204" type="button">赞 <b>1204</b></button>
+            <button class="op fav" type="button">收藏</button>
+            <button class="op" data-share="给女儿的一封信" type="button">分享</button>
+            <button class="op" data-comment="给女儿的一封信" type="button">评论</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <div>
+            <h3><span class="idx">04</span>《一座剧院的幕后 48 小时》</h3>
+            <p>从灯光装台到首演谢幕，跟随舞台监督走完完整流程，了解演出行业的真实日常。</p>
+            <div class="tagrow" style="margin-top:8px"><span class="tag">创作幕后</span><span class="tag">艺术美学</span><span class="tag">职场日常</span></div>
+          </div>
+          <span class="views">4.9 万播放</span>
+          <div class="ops">
+            <button class="op like" data-likes="398" type="button">赞 <b>398</b></button>
+            <button class="op fav" type="button">收藏</button>
+            <button class="op" data-share="剧院的幕后48小时" type="button">分享</button>
+            <button class="op" data-comment="剧院的幕后48小时" type="button">评论</button>
+          </div>
+        </article>
+        <article class="vitem">
+          <div>
+            <h3><span class="idx">05</span>《声音采集笔记》：在菜市场录一张专辑</h3>
+            <p>声音设计师用现场录音制作环境音乐，讲解拾音位与降噪处理的具体做法。</p>
+            <div class="tagrow" style="margin-top:8px"><span class="tag">音乐现场</span><span class="tag">知识科普</span></div>
+          </div>
+          <span class="views">6.6 万播放</span>
+          <div class="ops">
+            <button class="op like" data-likes="611" type="button">赞 <b>611</b></button>
+            <button class="op fav" type="button">收藏</button>
+            <button class="op" data-share="声音采集笔记" type="button">分享</button>
+            <button class="op" data-comment="声音采集笔记" type="button">评论</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 专题 -->
+  <section class="alt" id="topics">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Specials</div>
+          <h2>专题企划 · 持续运营中</h2>
+          <p>围绕大渔影视网品牌故事与内容生态，每季度推出一组主题企划，鼓励创作者提交原创作品。</p>
+        </div>
+      </div>
+      <div class="topic-grid">
+        <article class="topic">
+          <span class="status"><i></i>更新至第 2 集 · 连载中</span>
+          <h3>《渔火不熄》海边夜班纪实企划</h3>
+          <p>走进海边小城的深夜时刻，记录夜班工作者与海的关系，用长镜头保留真实的呼吸。</p>
+          <ul>
+            <li>第 1 集 · 凌晨四点的渔市，冰块与体温</li>
+            <li>第 2 集 · 码头值班室的十二小时</li>
+            <li>第 3 集 · 一锅宵夜里的家常味（预告）</li>
+          </ul>
+          <div class="meta"><span>共 5 集</span><span>策划：大渔内容中心</span><span class="push-right">4K 高清</span></div>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>征集中 · 报名开放</span>
+          <h3>《我的十分钟》原创短片挑战</h3>
+          <p>面向全站创作者的短片比赛，用十分钟讲完一个真实故事，优秀作品获得官方推荐与制作支持。</p>
+          <ul>
+            <li>投稿时间：12 月 1 日至 12 月 31 日</li>
+            <li>评审维度：叙事、影像、声音、完成度</li>
+            <li>奖励：签约机会 + 制作基金 + 首页推荐</li>
+          </ul>
+          <div class="meta"><span>已报名 286 人</span><span>官方比赛</span><span class="push-right"><button class="op" id="topicJoin" type="button">我要报名</button></span></div>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>长期企划 · 每月更新</span>
+          <h3>《手艺在场》在地文化影像档案</h3>
+          <p>系统记录沿海地区的手工技艺，从补网、木作到腌制，为正在消失的技艺留下高清影像档案。</p>
+          <ul>
+            <li>第 9 期 · 修补一张旧渔网的完整流程</li>
+            <li>第 10 期 · 一口老缸的腌制技艺</li>
+            <li>第 11 期 · 船木家具的打样与打磨</li>
+          </ul>
+          <div class="meta"><span>已收录 46 项技艺</span><span>资料开放查阅</span></div>
+        </article>
+        <article class="topic">
+          <span class="status"><i></i>投票中 · 本周截止</span>
+          <h3>《冬夜放映厅》社区共创片单</h3>
+          <p>由社区用户投票选出冬季放映片单，入选作品将在官方频道连续展映一周。</p>
+          <ul>
+            <li>候选片单：现实题材 12 部、治愈短片 9 部</li>
+            <li>投票方式：站内作品页的投票按钮</li>
+            <li>展映时间：12 月 15 日至 12 月 22 日</li>
+          </ul>
+          <div class="meta"><span>已有 5213 人投票</span><span>社区共创</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 图文索引 -->
+  <section>
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Stories</div>
+          <h2>图文索引 · 影像之外的故事</h2>
+          <p>除了视频，大渔影视网也保留文字记录，帮助创作者沉淀经验与灵感。</p>
+        </div>
+      </div>
+      <div class="index-grid">
+        <article class="icard">
+          <div class="pic"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='a' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23e3f2f3'/%3E%3Cstop offset='1' stop-color='%230e7c86'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23a)'/%3E%3Cg stroke='%23ffffff' stroke-width='10' opacity='.6'%3E%3Cpath d='M80 300 L200 160 L300 240 L420 120 L560 300' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/g%3E%3Ccircle cx='150' cy='120' r='28' fill='%23f2c14e'/%3E%3Crect x='60' y='320' width='520' height='8' rx='4' fill='%23ffffff' opacity='.5'/%3E%3C/svg%3E" alt="图文索引封面：手绘折线构成的创作成长路径示意" width="640" height="400"></div>
+          <div class="txt">
+            <div class="tagrow"><span class="tag">经验分享</span></div>
+            <h3>从手机到摄影机：一个创作者的四年升级路线</h3>
+            <p>设备不是答案，方法论才是。作者复盘自己从随手拍到系列纪录片的四个阶段，附具体片单与练习方法。</p>
+            <div class="meta"><span>文 / 渔舟纪实</span><span class="push-right">12-01</span></div>
+          </div>
+        </article>
+        <article class="icard">
+          <div class="pic"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='b' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f7e6bf'/%3E%3Cstop offset='1' stop-color='%23a6702c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23b)'/%3E%3Cg fill='%23fff8e7' opacity='.75'%3E%3Crect x='100' y='110' width='120' height='160' rx='8'/%3E%3Crect x='260' y='70' width='120' height='200' rx='8'/%3E%3Crect x='420' y='130' width='120' height='140' rx='8'/%3E%3C/g%3E%3Cg stroke='%23a6702c' stroke-width='6' opacity='.55'%3E%3Cpath d='M120 250 h80'/%3E%3Cpath d='M280 210 h80'/%3E%3Cpath d='M440 230 h80'/%3E%3C/g%3E%3C/svg%3E" alt="图文索引封面：三块并列的影像档案卡片构成的手艺记录墙" width="640" height="400"></div>
+          <div class="txt">
+            <div class="tagrow"><span class="tag">在地文化</span><span class="tag">品牌故事</span></div>
+            <h3>我们为什么坚持记录手艺：大渔影视网的三年档案计划</h3>
+            <p>从第一条补网视频到今天，团队如何建立拍摄标准、访谈提纲与资料归档制度，形成可持续的内容生态。</p>
+            <div class="meta"><span>文 / 内容中心</span><span class="push-right">11-28</span></div>
+          </div>
+        </article>
+        <article class="icard">
+          <div class="pic"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 640 400'%3E%3Cdefs%3E%3ClinearGradient id='c' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f2430'/%3E%3Cstop offset='1' stop-color='%230e7c86'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='400' fill='url(%23c)'/%3E%3Cg fill='none' stroke='%23f2c14e' stroke-width='4' opacity='.9'%3E%3Ccircle cx='320' cy='180' r='80'/%3E%3Ccircle cx='320' cy='180' r='50'/%3E%3Ccircle cx='320' cy='180' r='20'/%3E%3C/g%3E%3Cpath d='M320 180 L520 300' stroke='%23f2c14e' stroke-width='4' opacity='.7'/%3E%3Cg fill='%23eafaf8' opacity='.7'%3E%3Crect x='80' y='320' width='90' height='10' rx='5'/%3E%3Crect x='190' y='320' width='60' height='10' rx='5'/%3E%3Crect x='270' y='320' width='120' height='10' rx='5'/%3E%3C/g%3E%3C/svg%3E" alt="图文索引封面：同心圆与取景框构成的剪辑思路示意" width="640" height="400"></div>
+          <div class="txt">
+            <div class="tagrow"><span class="tag">教程干货</span><span class="tag">创作灵感</span></div>
+            <h3>剪辑思路公开：把 40 小时素材剪成 12 分钟</h3>
+            <p>作者拆解《渔火不熄》的剪辑流程，从素材标记、结构搭建到声音铺底，给出可直接套用的工作清单。</p>
+            <div class="meta"><span>文 / 剪辑师阿森</span><span class="push-right">11-25</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 创作者 -->
+  <section class="alt" id="creators">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Creators</div>
+          <h2>大渔影视网创作者矩阵</h2>
+          <p>他们是平台的长期伙伴，也是内容生态中最真实的力量。点击作者卡片查看更多档案。</p>
+        </div>
+        <a class="more" href="#cta">成为创作者</a>
+      </div>
+      <div class="author-grid">
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#0e7c86">舟</span>
+            <div><h3>渔舟纪实</h3><span class="field">纪实影像 · 城市探索</span></div>
+          </div>
+          <p>十年纪录片摄影经验，擅长在嘈杂现场捕捉安静瞬间。代表作《渔火不熄》系列，坚持用长镜头与同期声保留真实质感，是目前站内口碑稳定的纪实作者。</p>
+          <div class="nums"><span><b>86</b>作品</span><span><b>24.6万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="渔舟纪实" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#a6702c">琴</span>
+            <div><h3>阿琴的手作间</h3><span class="field">手作DIY · 在地文化</span></div>
+          </div>
+          <p>海边长大的手艺人，专注渔网修补与旧物改造。视频节奏舒缓、步骤清晰，被很多学校选作劳动课参考素材，是平台手作类内容的代表创作者。</p>
+          <div class="nums"><span><b>52</b>作品</span><span><b>11.3万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="阿琴的手作间" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#244a3c">森</span>
+            <div><h3>阿森的厨房</h3><span class="field">美食烹饪 · 生活方式</span></div>
+          </div>
+          <p>餐厅主厨出身，擅长把当季食材做成家常菜。镜头干净、讲解细致，尤其擅长火候与调味原理，让观众看完就能复现，是站内高收藏率作者。</p>
+          <div class="nums"><span><b>138</b>作品</span><span><b>32.8万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="阿森的厨房" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#7d5a9c">迟</span>
+            <div><h3>迟到放映室</h3><span class="field">深度测评 · 行业观察</span></div>
+          </div>
+          <p>影评人转型的视频作者，专注放映设备与影像技术测评。内容以数据和实拍对照为主，观点克制、结论明确，常被影视从业者作为选购参考。</p>
+          <div class="nums"><span><b>74</b>作品</span><span><b>9.7万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="迟到放映室" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#b0553b">岚</span>
+            <div><h3>海风与岚</h3><span class="field">旅行见闻 · 户外活动</span></div>
+          </div>
+          <p>骑行与徒步爱好者，长期沿海岸线拍摄风景与人物。作品节奏明快，重视路线信息与安全提示，为户外新人提供可靠的入门攻略。</p>
+          <div class="nums"><span><b>93</b>作品</span><span><b>18.2万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="海风与岚" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+        <article class="author">
+          <div class="author-top">
+            <span class="av" style="background:#2c6e8f">声</span>
+            <div><h3>声音采集笔记</h3><span class="field">音乐现场 · 知识科普</span></div>
+          </div>
+          <p>声音设计师，走街串巷录环境音。视频以听觉体验为核心，配有详尽的技术说明，让普通观众也能理解拾音与混音的基本逻辑。</p>
+          <div class="nums"><span><b>41</b>作品</span><span><b>6.4万</b>粉丝</span></div>
+          <div class="ops"><button class="op author-btn" data-author="声音采集笔记" type="button">作者简介</button><button class="op fav" type="button">关注</button></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 榜单 -->
+  <section id="rank">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">Ranking</div>
+          <h2>数据榜单 · 每周更新</h2>
+          <p>依据播放、收藏与社区口碑综合计算，反映大渔影视网本周真实的内容热度。</p>
+        </div>
+      </div>
+      <div class="rank-grid">
+        <div class="rank">
+          <h3><span class="badge">热度</span>本周热播榜</h3>
+          <ol>
+            <li>海岸线 120 公里骑行记录<span>14.2万</span></li>
+            <li>渔火不熄 · 第 2 集<span>12.6万</span></li>
+            <li>给女儿的一封信<span>11.5万</span></li>
+            <li>海风里的厨房<span>9.7万</span></li>
+            <li>凌晨四点的渔市<span>8.4万</span></li>
+            <li>旧船木的新生活<span>7.8万</span></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3><span class="badge">新人</span>潜力创作者榜</h3>
+          <ol>
+            <li>北岸映画<span>+182%</span></li>
+            <li>小满的菜园<span>+147%</span></li>
+            <li>灯下档案<span>+131%</span></li>
+            <li>阿舟的工作台<span>+96%</span></li>
+            <li>晚风琴房<span>+88%</span></li>
+            <li>拾光手记<span>+72%</span></li>
+          </ol>
+        </div>
+        <div class="rank">
+          <h3><span class="badge">口碑</span>用户好评榜</h3>
+          <ol>
+            <li>修补一张旧渔网需要多少小时<span>9.6</span></li>
+            <li>一台老放映机的修复日记<span>9.5</span></li>
+            <li>声音采集笔记<span>9.4</span></li>
+            <li>一座剧院的幕后 48 小时<span>9.3</span></li>
+            <li>旧船木的新生活<span>9.2</span></li>
+            <li>冬夜放映厅片单<span>9.1</span></li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 企业简介与关键词解析 -->
+  <section class="alt" id="brand">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <div class="kicker">About &amp; Insight</div>
+          <h2>品牌故事与行业深度解析</h2>
+          <p>大渔影视网官方网站，坚持以原创和品质为核心，把真实的影像交给真实的人。</p>
+        </div>
+      </div>
+
+      <div class="intro-card">
+        <h2>一家以真实为底色的视频企业</h2>
+        <p>大渔影视网是一家专注原创高清视频内容的企业，官方网站承载作品展映、创作者社区与企业动态三大板块。我们深耕纪实影像与原创短片这一<span class="hl">垂直领域</span>，为观众提供正版、高清、可长期观看的精品内容，也为创作者提供从选题、制作到发行的完整支持。截至目前，平台签约创作者超过 300 位，累计上线原创作品 1.2 万余部，形成了以海岸记录、手艺档案、城市观察为核心的多元内容生态。</p>
+        <p>我们相信内容的价值来自<span class="hl">持续运营</span>与真实陪伴：不追逐短期流量，而是用稳定的更新频率、严格的制作标准与开放的社区讨论，让好作品被看见、被收藏、被反复观看。</p>
+        <div class="mini-stats">
+          <div><b>1.2 万+</b><span>原创高清作品</span></div>
+          <div><b>96.4%</b><span>用户好评率</span></div>
+          <div><b>8 年</b><span>持续运营时长</span></div>
+        </div>
+      </div>
+
+      <div class="analysis" style="margin-top:30px">
+        <div class="block">
+          <h3><span class="no">1</span>大渔影视网的内容定位：为什么选择纪实这条窄路</h3>
+          <p>视频平台的竞争常常围绕题材宽度展开，而大渔影视网选择了相反的方向：把镜头对准具体的人、具体的街区与具体的劳动。我们最初的地方内容只有一部《凌晨四点的渔市》，拍摄对象是卸货工人与摊主，没有解说，也没有配乐，全部依靠现场声与长时间注视。上线后，评论区出现了大量本地观众的补充与纠错，这让我们意识到，纪实内容真正的影响力来自真实细节的可验证性，而非情绪煽动。</p>
+          <p>因此，平台把内容标准写成三条：一是必须取得被摄者的正式授权；二是关键信息必须可回溯，不能为了叙事效果改写事实；三是画面与声音尽量保留现场原貌，后期仅做必要的清晰度与音量处理。这三条标准虽然提高了制作门槛，却让大渔影视网在行业内建立了值得信赖的口碑，也让不少企业客户愿意把品牌纪录片的制作交给我们的创作者团队。</p>
+        </div>
+        <div class="block">
+          <h3><span class="no">2</span>产品与技术：一个视频品牌官网该解决什么问题</h3>
+          <p>作为官方网站，大渔影视网并不只是作品陈列柜。我们围绕观看、检索、参与三条路径设计产品：观看端提供多清晰度自适应与离线下载，保证在弱网环境下也能流畅播放；检索端通过标签体系串联作品、作者与专题，用户可以顺着“手艺”“海岸”“夜班”这些标签连续发现内容；参与端则提供投稿入口、报名比赛、投票共创与评论互动，让用户不只是观众，也是内容生态的共建者。</p>
+          <p>技术层面，平台对高清素材采用统一转码规范，封面图与缩略图分别适配横屏与竖屏场景，播放器记录观看进度并同步到账号。对创作者而言，后台提供素材清单模板、发布检查表与数据复盘面板，帮助作者把创作经验沉淀为可复用的方法。这些看似基础的能力，恰恰是视频品牌能够长期运营的地基。</p>
+          <div class="kv"><span>高清转码</span><span>标签检索</span><span>离线下载</span><span>数据复盘</span></div>
+        </div>
+        <div class="block">
+          <h3><span class="no">3</span>创作者生态：从投稿到签约的四级成长路径</h3>
+          <p>大渔影视网把创作者成长拆成四个阶段：初投、入选、签约与联合出品。初投阶段，作者通过投稿入口上传作品与创作说明，编辑部在五个工作日内给出反馈；入选阶段，作品进入官方频道展映，并获得站内流量扶持与评论运营建议；签约阶段，作者可参与平台专题企划，获得制作资源与拍摄协调支持；联合出品阶段，作者与平台共同承担选题与发行，分享长期收益。</p>
+          <p>为了让成长路径可被检验，平台设置季度评审与年度榜单，评审维度包括叙事完成度、影像质量、声音设计与社区反馈。我们不承诺一夜爆红，只承诺每一部认真完成的作品都能获得专业的反馈与稳定的曝光。这种<span class="hl">匠心</span>导向的机制，使社区氛围保持克制、友善，也让创作者愿意长期留下。</p>
+        </div>
+        <div class="block">
+          <h3><span class="no">4</span>社区与责任：让品牌影响力回到真实生活</h3>
+          <p>社区不是装饰。大渔影视网每月组织线上放映会，作者与观众在同一时间观看并讨论，讨论记录会整理成文字稿公开，方便后来者查阅。对于涉及在地文化的选题，平台会邀请当地居民参与初审，避免外部视角的误读。我们还把一部分作品授权给学校和社区做非商业放映，并为劳动教育、影像素养课程提供免费片单。</p>
+          <p>这些做法并不直接带来播放量，但它们构成了品牌的社会责任与长期价值。用户至上是我们的基本原则：遇到版权争议，优先下架核查；遇到事实纠错，公开更正说明；遇到创作者权益问题，由平台先行垫付并协助维权。正是这些日常的、琐碎的选择，让“大渔影视网”四个字逐渐成为用户首选的纪实影像入口。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 评价与动态 -->
+  <section>
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:22px">
+            <div>
+              <div class="kicker">Reviews</div>
+              <h2>用户评价</h2>
+              <p>来自社区的真实反馈，长度与关注点各不相同。</p>
+            </div>
+          </div>
+          <div class="quotes">
+            <article class="quote">
+              <p>追《渔火不熄》追了两个月，最喜欢的是没有强行升华。凌晨的渔市就该是吵的、湿的，看完想去本地走一趟。</p>
+              <div class="stars">★★★★★</div>
+              <div class="who"><span class="av" style="background:#0e7c86">林</span><span><b>林间小径</b> · 观看 128 部作品</span></div>
+            </article>
+            <article class="quote">
+              <p>补网那期我反复看了三遍，步骤写得特别清楚。作为劳动课老师，我把链接发给学生家长了，希望这样的内容多一点。</p>
+              <div class="stars">★★★★★</div>
+              <div class="who"><span class="av" style="background:#a6702c">周</span><span><b>周老师</b> · 观看 46 部作品</span></div>
+            </article>
+            <article class="quote">
+              <p>画质确实稳，弱网也不卡。唯一建议是希望增加按制作年份筛选，找老片有点费劲。</p>
+              <div class="who"><span class="av" style="background:#244a3c">沈</span><span><b>沈默的鱼</b> · 观看 302 部作品</span></div>
+            </article>
+            <article class="quote">
+              <p>投稿第二天就收到反馈，编辑给了很具体的建议，不是模板回复。虽然没入选，但感觉被认真对待了。</p>
+              <div class="stars">★★★★☆</div>
+              <div class="who"><span class="av" style="background:#7d5a9c">小</span><span><b>小满的菜园</b> · 新人创作者</span></div>
+            </article>
+            <article class="quote">
+              <p>作为本地人，看你们拍的老码头很亲切，也谢谢你们没有把这里拍成网红打卡点，保留了它本来的样子。</p>
+              <div class="stars">★★★★★</div>
+              <div class="who"><span class="av" style="background:#b0553b">阿</span><span><b>阿海</b> · 观看 89 部作品</span></div>
+            </article>
+            <article class="quote">
+              <p>放映设备测评做得很扎实，给了对照画面和实测数据，比很多带货视频可信。希望更新频率再快一点。</p>
+              <div class="who"><span class="av" style="background:#2c6e8f">光</span><span><b>光影工作者</b> · 观看 211 部作品</span></div>
+            </article>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-head" style="margin-bottom:22px" id="news">
+            <div>
+              <div class="kicker">Updates</div>
+              <h2>企业动态</h2>
+              <p>官方发布与内容更新记录。</p>
+            </div>
+          </div>
+          <ul class="news">
+            <li>
+              <time>2026-12-01</time>
+              <div><h3>《渔火不熄》第 2 集上线</h3><p>4K 高清正版首播，配套发布导演手记与拍摄地图。</p></div>
+              <span class="pill">官方发布</span>
+            </li>
+            <li>
+              <time>2026-11-29</time>
+              <div><h3>创作者扶持计划第 9 期开放报名</h3><p>新增 30 个签约名额，提供制作基金与拍摄协调支持。</p></div>
+              <span class="pill">报名</span>
+            </li>
+            <li>
+              <time>2026-11-27</time>
+              <div><h3>客户端 v4.2 版本更新</h3><p>支持离线下载、倍速观看与跨设备进度同步。</p></div>
+              <span class="pill">产品</span>
+            </li>
+            <li>
+              <time>2026-11-22</time>
+              <div><h3>《手艺在场》档案新增 6 项技艺</h3><p>涵盖腌制、船木与绳索工艺，资料开放查阅。</p></div>
+              <span class="pill">内容生态</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 辅助区 -->
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <div class="sec-head" style="margin-bottom:22px">
+            <div>
+              <div class="kicker">FAQ</div>
+              <h2>常见问题</h2>
+              <p>关于观看、投稿与版权的说明。</p>
+            </div>
+          </div>
+          <div class="faq">
+            <details open>
+              <summary>大渔影视网的作品都可以免费观看吗？</summary>
+              <div class="ans">平台大部分原创短片与纪实内容免费开放，部分联合出品的长片提供限时免费或会员高清观看。所有内容均为正版授权，页面会标注清晰度与授权范围。</div>
+            </details>
+            <details>
+              <summary>如何向平台投稿自己的作品？</summary>
+              <div class="ans">点击页面上的“投稿上传”按钮，填写作品信息与创作说明并附上可下载的成片链接。编辑部会在五个工作日内给出反馈，通过后安排上线与推荐。</div>
+            </details>
+            <details>
+              <summary>投稿对时长和画质有要求吗？</summary>
+              <div class="ans">建议时长 5 至 90 分钟，分辨率不低于 1080p，音频无爆音与明显底噪。手机拍摄作品同样欢迎，我们更看重叙事完成度与真实性。</div>
+            </details>
+            <details>
+              <summary>平台如何保护创作者版权？</summary>
+              <div class="ans">作品上线前签署授权协议，明确使用范围与期限。发现侵权时平台先行下架核查，并协助创作者取证与维权，相关流程在帮助中心可查。</div>
+            </details>
+            <details>
+              <summary>观看时卡顿或无法播放怎么办？</summary>
+              <div class="ans">可在播放器中手动切换清晰度，或使用离线下载后观看。若问题持续，请通过页面底部联系方式反馈，并附上设备型号与出现时间。</div>
+            </details>
+            <details>
+              <summary>可以申请在社区或学校做非商业放映吗？</summary>
+              <div class="ans">可以。我们支持教育与公益场景的非商业放映，提交放映时间、地点与人数说明后，平台会提供片单与授权函。</div>
+            </details>
+          </div>
+        </div>
+
+        <div>
+          <div class="sec-head" style="margin-bottom:22px">
+            <div>
+              <div class="kicker">Partners</div>
+              <h2>合作品牌与伙伴</h2>
+              <p>共同支持原创影像的长期伙伴。</p>
+            </div>
+          </div>
+          <div class="partners">
+            <div class="partner"><span class="mark" style="background:#0e7c86">海</span><b>海屿文旅</b><span>在地文化合作</span></div>
+            <div class="partner"><span class="mark" style="background:#a6702c">木</span><b>木言家具</b><span>纪录片联合出品</span></div>
+            <div class="partner"><span class="mark" style="background:#244a3c">山</span><b>山行户外</b><span>户外内容支持</span></div>
+            <div class="partner"><span class="mark" style="background:#2c6e8f">声</span><b>声野音频</b><span>声音技术合作</span></div>
+          </div>
+
+          <div class="sec-head" style="margin:30px 0 22px">
+            <div>
+              <div class="kicker">Contact</div>
+              <h2>联系与投稿</h2>
+            </div>
+          </div>
+          <div class="intro-card" style="padding:22px 24px">
+            <p style="margin-top:0">商务合作：brand@dayufilm.example</p>
+            <p>投稿咨询：creator@dayufilm.example</p>
+            <p>媒体与放映申请：press@dayufilm.example</p>
+            <p style="color:var(--muted);font-size:13.5px">工作时间：周一至周五 10:00–18:00，节假日顺延。</p>
+            <div class="hero-actions" style="margin-top:16px">
+              <button class="btn btn-primary" id="uploadBtn2" type="button">投稿上传</button>
+              <button class="btn btn-ghost" id="shareBtn" type="button">分享本站</button>
+              <button class="btn btn-ghost" id="reportBtn" type="button">反馈建议</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section id="cta">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入大渔影视网创作者社区</h2>
+          <p>无论你拍的是码头凌晨、厨房烟火，还是一条走了很多次的街道，只要真实、认真、愿意反复打磨，我们都欢迎你上传作品。平台提供制作基金、拍摄协调、发行推荐与长期分成，让创作可以持续。</p>
+        </div>
+        <div class="hero-actions">
+          <button class="btn btn-gold" id="uploadBtn3" type="button">立即投稿</button>
+          <a class="btn btn-ghost" href="#creators" style="background:transparent;color:#eafaf8;border-color:rgba(255,255,255,.32)">查看作者</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top" aria-label="返回顶部">
+          <span class="logo-mark">渔</span>
+          <span class="logo-txt"><strong>大渔影视网</strong><span>DAYU FILM</span></span>
+        </a>
+        <p>大渔影视网官方网站，专注原创高清视频内容与创作者社区，深耕纪实影像与原创短片领域，持续运营，值得信赖。</p>
+        <p style="color:#7d99a1;font-size:12.5px;margin-top:10px">我们以真实、温暖与专业，陪伴每一位创作者成长。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <a href="#content">精品内容</a>
+        <a href="#videos">热门视频</a>
+        <a href="#topics">专题企划</a>
+        <a href="#rank">数据榜单</a>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <a href="#creators">创作者矩阵</a>
+        <a href="#cta">投稿上传</a>
+        <a href="#faq">常见问题</a>
+        <a href="#news">企业动态</a>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <a href="#brand">品牌故事</a>
+        <a href="#brand">行业解析</a>
+        <a href="#faq">联系与放映</a>
+        <a href="#notice">官方发布</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大渔影视网 版权所有</span>
+      <span>持续运营中 · 原创正版 · 高清呈现</span>
+      <span>备案号：海ICP备2026001188号-2</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 分享弹窗 -->
+<div class="modal-mask" id="shareModal">
+  <div class="modal modal-wrap">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h3>分享这份影像清单</h3>
+    <p class="sub" id="shareSub">把大渔影视网推荐给同样喜欢纪实影像的朋友。</p>
+    <div class="share-row">
+      <button type="button" data-share-way="微信">微信</button>
+      <button type="button" data-share-way="微博">微博</button>
+      <button type="button" data-share-way="QQ">QQ</button>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-primary" id="copyLink" type="button">复制链接</button>
+      <button class="btn btn-ghost" data-close type="button">稍后再说</button>
+    </div>
+  </div>
+</div>
+
+<!-- 评论弹窗 -->
+<div class="modal-mask" id="commentModal">
+  <div class="modal modal-wrap">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="commentTitle">作品评论</h3>
+    <p class="sub">社区讨论保持友善与具体，欢迎补充你观察到的细节。</p>
+    <ul class="comment-list" id="commentList">
+      <li><b>林间小径</b>：码头那段同期声处理得很克制，没有多余配乐。</li>
+      <li><b>沈默的鱼</b>：52 分处的长镜头我看了两遍，构图很稳。</li>
+      <li><b>阿海</b>：本地人表示细节还原度很高，谢谢拍摄团队。</li>
+    </ul>
+    <form id="commentForm">
+      <label for="commentInput">写下你的评论</label>
+      <textarea id="commentInput" placeholder="说说你注意到的细节……" required></textarea>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">发布评论</button>
+        <button class="btn btn-ghost" data-close type="button">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 作者弹窗 -->
+<div class="modal-mask" id="authorModal">
+  <div class="modal modal-wrap">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h3 id="authorName">创作者档案</h3>
+    <p class="sub" id="authorField">创作者</p>
+    <div class="intro-card" style="margin-top:16px;padding:18px 20px;box-shadow:none">
+      <p style="margin-top:0;font-size:14px" id="authorBio">正在加载创作者信息。</p>
+      <div class="mini-stats" style="margin-top:14px" id="authorNums">
+        <div><b>—</b><span>作品</span></div>
+        <div><b>—</b><span>粉丝</span></div>
+        <div><b>—</b><span>好评率</span></div>
+      </div>
+    </div>
+    <div class="modal-actions" style="margin-top:18px">
+      <button class="btn btn-primary" id="authorFollow" type="button">关注</button>
+      <button class="btn btn-ghost" data-close type="button">关闭</button>
+    </div>
+  </div>
+</div>
+
+<!-- 投稿弹窗 -->
+<div class="modal-mask" id="uploadModal">
+  <div class="modal modal-wrap">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h3>投稿上传</h3>
+    <p class="sub">填写作品信息，编辑部将在五个工作日内反馈。</p>
+    <form id="uploadForm">
+      <div>
+        <label for="upTitle">作品标题</label>
+        <input id="upTitle" type="text" placeholder="例如：凌晨四点的渔市" required>
+      </div>
+      <div>
+        <label for="upAuthor">作者昵称</label>
+        <input id="upAuthor" type="text" placeholder="你的创作署名" required>
+      </div>
+      <div>
+        <label for="upType">内容类型</label>
+        <select id="upType">
+          <option>纪实影像</option>
+          <option>原创短片</option>
+          <option>手作教程</option>
+          <option>行业观察</option>
+          <option>旅行见闻</option>
+        </select>
+      </div>
+      <div>
+        <label for="upDesc">创作说明</label>
+        <textarea id="upDesc" placeholder="拍摄背景、时长、拍摄设备与授权情况……" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">提交作品</button>
+        <button class="btn btn-ghost" data-close type="button">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal-mask" id="reportModal">
+  <div class="modal modal-wrap">
+    <button class="close" data-close type="button" aria-label="关闭">×</button>
+    <h3>反馈与建议</h3>
+    <p class="sub">你的反馈会进入产品与内容团队的定期复盘。</p>
+    <form id="reportForm">
+      <div>
+        <label for="repType">反馈类型</label>
+        <select id="repType">
+          <option>播放体验</option>
+          <option>内容纠错</option>
+          <option>版权问题</option>
+          <option>投稿流程</option>
+          <option>其他建议</option>
+        </select>
+      </div>
+      <div>
+        <label for="repDesc">具体说明</label>
+        <textarea id="repDesc" placeholder="请描述你遇到的问题或建议……" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-primary" type="submit">提交反馈</button>
+        <button class="btn btn-ghost" data-close type="button">取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('on'); }, 2400);
+  }
+
+  // 移动端导航
+  var menuToggle = document.getElementById('menuToggle');
+  var nav = document.getElementById('nav');
+  if(menuToggle && nav){
+    menuToggle.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.addEventListener('click', function(e){
+      if(e.target.tagName === 'A'){
+        nav.classList.remove('open');
+        menuToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  }
+
+  // 搜索
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var searchHint = document.getElementById('searchHint');
+  var titles = Array.prototype.map.call(document.querySelectorAll('h3'), function(h){ return h.textContent.trim(); });
+  var authors = ['渔舟纪实','阿琴的手作间','阿森的厨房','迟到放映室','海风与岚','声音采集笔记'];
+  function doSearch(){
+    var q = (searchInput.value || '').trim();
+    if(!q){
+      searchHint.classList.remove('on');
+      searchHint.textContent = '';
+      return;
+    }
+    var hitTitles = titles.filter(function(t){ return t.indexOf(q) !== -1; }).slice(0,3);
+    var hitAuthors = authors.filter(function(a){ return a.indexOf(q) !== -1; });
+    var msg = '搜索 “' + q + '” · ';
+    if(hitTitles.length){
+      msg += '匹配内容 ' + hitTitles.length + ' 条：' + hitTitles.join('；');
+    } else if(hitAuthors.length){
+      msg += '找到创作者：' + hitAuthors.join('、');
+    } else {
+      msg += '暂未找到直接结果，试试“纪实”“手作”“渔火”“骑行”等关键词。';
+    }
+    searchHint.textContent = msg;
+    searchHint.classList.add('on');
+    showToast('已完成站内检索');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  // 点赞
+  document.addEventListener('click', function(e){
+    var like = e.target.closest ? e.target.closest('.op.like') : null;
+    if(like){
+      var base = parseInt(like.getAttribute('data-likes'), 10) || 0;
+      var on = like.classList.toggle('active');
+      var num = base + (on ? 1 : 0);
+      like.innerHTML = '赞 <b>' + num + '</b>';
+      showToast(on ? '已点赞' : '已取消点赞');
+    }
+  });
+
+  // 收藏
+  document.addEventListener('click', function(e){
+    var fav = e.target.closest ? e.target.closest('.op.fav') : null;
+    if(fav){
+      var on = fav.classList.toggle('active');
+      fav.textContent = on ? '已收藏' : '收藏';
+      showToast(on ? '已加入收藏夹' : '已取消收藏');
+    }
+  });
+
+  // 弹窗通用
+  function openModal(id){
+    var m = document.getElementById(id);
+    if(m) m.classList.add('on');
+  }
+  function closeModal(m){
+    if(m) m.classList.remove('on');
+  }
+  Array.prototype.forEach.call(document.querySelectorAll('.modal-mask'), function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('[data-close]'), function(btn){
+    btn.addEventListener('click', function(){
+      closeModal(btn.closest('.modal-mask'));
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      Array.prototype.forEach.call(document.querySelectorAll('.modal-mask.on'), closeModal);
+    }
+  });
+
+  // 分享
+  var shareModal = document.getElementById('shareModal');
+  var shareSub = document.getElementById('shareSub');
+  function openShare(title){
+    shareSub.textContent = title
+      ? '正在分享：' + title + '，把好作品推荐给朋友。'
+      : '把大渔影视网推荐给同样喜欢纪实影像的朋友。';
+    openModal('shareModal');
+  }
+  var shareBtn = document.getElementById('shareBtn');
+  var shareBtnTop = document.getElementById('shareBtnTop');
+  if(shareBtn) shareBtn.addEventListener('click', function(){ openShare(''); });
+  if(shareBtnTop) shareBtnTop.addEventListener('click', function(){ openShare(''); });
+
+  document.addEventListener('click', function(e){
+    var s = e.target.closest ? e.target.closest('[data-share]') : null;
+    if(s){
+      openShare(s.getAttribute('data-share'));
+    }
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll('[data-share-way]'), function(btn){
+    btn.addEventListener('click', function(){
+      showToast('已生成' + btn.getAttribute('data-share-way') + '分享卡片，请在新窗口完成发送');
+      closeModal(shareModal);
+    });
+  });
+
+  var copyLink = document.getElementById('copyLink');
+  if(copyLink){
+    copyLink.addEventListener('click', function(){
+      var url = 'https://www.dayufilm.example/';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可粘贴分享');
+          closeModal(shareModal);
+        }).catch(function(){
+          showToast('复制失败，请手动复制页面链接');
+        });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制页面链接');
+      }
+    });
+  }
+
+  // 评论
+  var commentTitle = document.getElementById('commentTitle');
+  var commentList = document.getElementById('commentList');
+  var commentForm = document.getElementById('commentForm');
+  var commentInput = document.getElementById('commentInput');
+  document.addEventListener('click', function(e){
+    var c = e.target.closest ? e.target.closest('[data-comment]') : null;
+    if(c){
+      commentTitle.textContent = '《' + c.getAttribute('data-comment') + '》评论';
+      openModal('commentModal');
+    }
+  });
+  commentForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = commentInput.value.trim();
+    if(!v) return;
+    var li = document.createElement('li');
+    li.innerHTML = '<b>我</b>：' + v.replace(/[<>&]/g, function(ch){
+      return {'<':'&lt;','>':'&gt;','&':'&amp;'}[ch];
+    });
+    commentList.appendChild(li);
+    commentInput.value = '';
+    showToast('评论已发布');
+  });
+
+  // 作者
+  var authorData = {
+    '渔舟纪实': {field:'纪实影像 · 城市探索', bio:'十年纪录片摄影经验，擅长在嘈杂现场捕捉安静瞬间。代表作《渔火不熄》系列，坚持用长镜头与同期声保留真实质感。', works:'86', fans:'24.6万', rate:'98%'},
+    '阿琴的手作间': {field:'手作DIY · 在地文化', bio:'海边长大的手艺人，专注渔网修补与旧物改造。视频节奏舒缓、步骤清晰，被多所学校选作劳动课参考素材。', works:'52', fans:'11.3万', rate:'97%'},
+    '阿森的厨房': {field:'美食烹饪 · 生活方式', bio:'餐厅主厨出身，擅长把当季食材做成家常菜。镜头干净、讲解细致，尤其擅长火候与调味原理。', works:'138', fans:'32.8万', rate:'96%'},
+    '迟到放映室': {field:'深度测评 · 行业观察', bio:'影评人转型的视频作者，专注放映设备与影像技术测评。内容以数据和实拍对照为主，观点克制、结论明确。', works:'74', fans:'9.7万', rate:'95%'},
+    '海风与岚': {field:'旅行见闻 · 户外活动', bio:'骑行与徒步爱好者，长期沿海岸线拍摄风景与人物。作品节奏明快，重视路线信息与安全提示。', works:'93', fans:'18.2万', rate:'96%'},
+    '声音采集笔记': {field:'音乐现场 · 知识科普', bio:'声音设计师，走街串巷录环境音。视频以听觉体验为核心，配有详尽的技术说明，帮助观众理解拾音逻辑。', works:'41', fans:'6.4万', rate:'99%'}
+  };
+  var authorName = document.getElementById('authorName');
+  var authorField = document.getElementById('authorField');
+  var authorBio = document.getElementById('authorBio');
+  var authorNums = document.getElementById('authorNums');
+  var authorFollow = document.getElementById('authorFollow');
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('.author-btn') : null;
+    if(b){
+      var name = b.getAttribute('data-author');
+      var d = authorData[name] || {field:'创作者', bio:'该创作者的完整档案正在整理中。', works:'—', fans:'—', rate:'—'};
+      authorName.textContent = name;
+      authorField.textContent = d.field;
+      authorBio.textContent = d.bio;
+      authorNums.innerHTML = '<div><b>' + d.works + '</b><span>作品</span></div>'
+        + '<div><b>' + d.fans + '</b><span>粉丝</span></div>'
+        + '<div><b>' + d.rate + '</b><span>好评率</span></div>';
+      authorFollow.textContent = '关注';
+      authorFollow.classList.remove('btn-gold');
+      authorFollow.classList.add('btn-primary');
+      authorFollow.setAttribute('data-name', name);
+      openModal('authorModal');
+    }
+  });
+  authorFollow.addEventListener('click', function(){
+    var name = authorFollow.getAttribute('data-name') || '创作者';
+    if(authorFollow.textContent === '关注'){
+      authorFollow.textContent = '已关注';
+      authorFollow.classList.remove('btn-primary');
+      authorFollow.classList.add('btn-gold');
+      showToast('已关注 ' + name);
+    } else {
+      authorFollow.textContent = '关注';
+      authorFollow.classList.remove('btn-gold');
+      authorFollow.classList.add('btn-primary');
+      showToast('已取消关注');
+    }
+  });
+
+  // 投稿
+  function openUpload(){ openModal('uploadModal'); }
+  ['uploadBtn','uploadBtn2','uploadBtn3'].forEach(function(id){
+    var b = document.getElementById(id);
+    if(b) b.addEventListener('click', openUpload);
+  });
+  var uploadForm = document.getElementById('uploadForm');
+  uploadForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var t = document.getElementById('upTitle').value.trim();
+    if(!t) return;
+    showToast('《' + t + '》已提交，编辑部将在五个工作日内反馈');
+    uploadForm.reset();
+    closeModal(document.getElementById('uploadModal'));
+  });
+
+  // 报名
+  var topicJoin = document.getElementById('topicJoin');
+  if(topicJoin){
+    topicJoin.addEventListener('click', function(){
+      showToast('《我的十分钟》报名已开启，请在投稿弹窗填写作品信息');
+      openUpload();
+    });
+  }
+
+  // 反馈
+  var reportBtn = document.getElementById('reportBtn');
+  if(reportBtn) reportBtn.addEventListener('click', function(){ openModal('reportModal'); });
+  var reportForm = document.getElementById('reportForm');
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    showToast('反馈已收到，感谢你帮助平台变得更好');
+    reportForm.reset();
+    closeModal(document.getElementById('reportModal'));
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('on'); }
+    else { toTop.classList.remove('on'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // 数字滚动
+  var counted = false;
+  function runCounters(){
+    if(counted) return;
+    var stats = document.querySelectorAll('[data-count]');
+    if(!stats.length) return;
+    var first = stats[0];
+    var rect = first.getBoundingClientRect();
+    if(rect.top > window.innerHeight + 100) return;
+    counted = true;
+    Array.prototype.forEach.call(stats, function(el){
+      var target = parseInt(el.getAttribute('data-count'), 10) || 0;
+      var start = 0;
+      var step = Math.max(1, Math.floor(target / 60));
+      var timer = setInterval(function(){
+        start += step;
+        if(start >= target){
+          start = target;
+          clearInterval(timer);
+        }
+        el.textContent = start >= 10000 ? (start / 10000).toFixed(1) + '万' : start;
+        if(target >= 1000 && start >= target){
+          el.textContent = target >= 10000 ? (target / 10000).toFixed(1) + '万' : target;
+        }
+      }, 26);
+    });
+  }
+  window.addEventListener('scroll', runCounters);
+  window.addEventListener('load', runCounters);
+  runCounters();
+})();
+</script>
+</body>
+  </html>
